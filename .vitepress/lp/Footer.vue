@@ -21,7 +21,7 @@ import { PAGE } from './tokens'
  */
 
 const WOODLED_LOGO_URL = '/customizer/woodled-logo.svg'
-const RUNSCALE_LOGO_URL = 'https://runscale.ru/runscale_logo_2026_2.svg'
+const RUNSCALE_LOGO_URL = 'https://gderost.ru/runscale_logo_2026_2.svg'
 
 const expanded = ref(false)
 const expandedRef = ref<HTMLElement | null>(null)
@@ -129,7 +129,7 @@ function toggleExpand() {
         </span>
 
         <a
-          href="https://runscale.ru"
+          href="https://gderost.ru"
           target="_blank"
           rel="noopener noreferrer"
           :style="{ display: 'inline-flex', alignItems: 'center', flexShrink: 0 }"

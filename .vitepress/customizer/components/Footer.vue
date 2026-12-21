@@ -131,7 +131,7 @@ function toggleExpand() {
         </span>
 
         <a
-          href="https://runscale.ru"
+          href="https://gderost.ru"
           target="_blank"
           rel="noopener noreferrer"
           :style="{ display: 'inline-flex', alignItems: 'center', flexShrink: 0 }"
